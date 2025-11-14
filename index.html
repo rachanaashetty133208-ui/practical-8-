@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College - Official Website</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--  Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">My College</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+  <ul class="navbar-nav ms-auto">
+
+    <li class="nav-item">
+      <a class="nav-link" href="#vision">Vision</a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#mission">Mission</a>
+    </li>
+
+    <!-- Courses with Accordion Dropdown -->
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" href="#" id="courseDropdown" role="button" data-bs-toggle="dropdown">
+        Courses
+      </a>
+
+      <ul class="dropdown-menu p-3" aria-labelledby="courseDropdown" style="width:250px;">
+
+        <!-- Accordion -->
+        <div class="accordion" id="courseAccordion">
+
+          <!-- UG Courses -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed p-2" type="button" data-bs-toggle="collapse" data-bs-target="#ugCourses">
+                Undergraduate (UG)
+              </button>
+            </h2>
+            <div id="ugCourses" class="accordion-collapse collapse">
+              <div class="accordion-body p-2">
+                <a class="dropdown-item" href="#">B.Tech</a>
+                <a class="dropdown-item" href="#">BCA</a>
+                <a class="dropdown-item" href="#">BBA</a>
+                <a class="dropdown-item" href="#">B.Com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PG Courses -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed p-2" type="button" data-bs-toggle="collapse" data-bs-target="#pgCourses">
+                Postgraduate (PG)
+              </button>
+            </h2>
+            <div id="pgCourses" class="accordion-collapse collapse">
+              <div class="accordion-body p-2">
+                <a class="dropdown-item" href="#">M.Tech</a>
+                <a class="dropdown-item" href="#">MCA</a>
+                <a class="dropdown-item" href="#">MBA</a>
+                <a class="dropdown-item" href="#">M.Com</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Diploma Courses -->
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed p-2" type="button" data-bs-toggle="collapse" data-bs-target="#diplomaCourses">
+                Diploma
+              </button>
+            </h2>
+            <div id="diplomaCourses" class="accordion-collapse collapse">
+              <div class="accordion-body p-2">
+                <a class="dropdown-item" href="#">Diploma in CSE</a>
+                <a class="dropdown-item" href="#">Diploma in Civil</a>
+                <a class="dropdown-item" href="#">Diploma in Mechanical</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </ul>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link" href="#contact">Contact</a>
+    </li>
+
+  </ul>
+</div>
+
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center text-light d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Welcome to My College</h1>
+      <p class="lead">Empowering students through innovation and excellence.</p>
+      <a href="#courses" class="btn btn-warning mt-3 fw-semibold">Explore Courses</a>
+    </div>
+  </section>
+
+  <!--  Vision & Mission Section -->
+  <section id="vision" class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4">Vision & Mission</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="p-4 shadow-sm rounded bg-white h-100">
+            <h4 class="text-primary fw-bold">Our Vision</h4>
+            <p>To be a leading institution in higher education that fosters innovation, research, and social responsibility to build a better future for all.</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-4 shadow-sm rounded bg-white h-100">
+            <h4 class="text-primary fw-bold">Our Mission</h4>
+            <ul class="text-start">
+              <li>To provide quality education and skill-based learning.</li>
+              <li>To encourage innovation and entrepreneurship.</li>
+              <li>To develop responsible global citizens with strong ethics.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!--Slidesssssssssssss-->
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attractive Image Slider</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slider">
+  <div class="slides">
+    <img src="mu1.jpg" alt="">
+    <img src="mu2.jpg" alt="">
+    <img src="mu3.jpeg" alt="">
+    <img src="mu4.jpg" alt="">
+    <img src="mu.jpg" alt="">
+  </div>
+</div>
+
+</body>
+</html>
+
+
+  <!-- Courses Section with Accordion -->
+  <section id="courses" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Courses Offered</h2>
+      <div class="accordion" id="courseAccordion">
+        
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#bca">
+              Bachelor of Computer Applications (BCA)
+            </button>
+          </h2>
+          <div id="bca" class="accordion-collapse collapse show" data-bs-parent="#courseAccordion">
+            <div class="accordion-body">
+              Learn programming, web development, and database management to build a strong IT career foundation.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#bba">
+              Bachelor of Business Administration (BBA)
+            </button>
+          </h2>
+          <div id="bba" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+            <div class="accordion-body">
+              Gain managerial, marketing, and entrepreneurial skills to excel in business leadership roles.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#engineering">
+              Bachelor of Engineering (BE)
+            </button>
+          </h2>
+          <div id="engineering" class="accordion-collapse collapse" data-bs-parent="#courseAccordion">
+            <div class="accordion-body">
+              Offers specializations in Computer, Mechanical, Electrical, and Civil Engineering to create future innovators.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-primary text-light py-5">
+    <div class="container text-center">
+      <h2>Contact Us</h2>
+      <p>123 College Road, City Name, State, 123456</p>
+      <p>Email: info@mycollege.edu | Phone: +91 98765 43210</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">&copy; 2025 My College | All Rights Reserved</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+
+.hero {
+  height: 80vh;
+  background: 
+    linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 80, 0.7)), 
+    url('mu.jpg') center/cover no-repeat;
+}
+
+
+/* Slider container */
+.slider {
+  width: 750px;
+  height: 500px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+/* Slides wrapper */
+.slides {
+  display: flex;
+  width: fit-content;
+  height: 100%;
+  animation: slide 20s infinite;
+}
+
+/* Fix image fitting issue */
+.slides img {
+  width: 750px;     /* fixed width */
+  height: 500px;    /* fixed height */
+  object-fit: cover;  /* fills while keeping proper aspect ratio */
+  flex-shrink: 0;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Zoom Effect */
+.slider:hover img {
+  transform: scale(1.05);
+}
+
+/* Pause animation on hover */
+.slider:hover .slides {
+  animation-play-state: paused;
+}
+
+/* Sliding animation */
+@keyframes slide {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(0); }
+
+  25% { transform: translateX(-750px); }
+  45% { transform: translateX(-750px); }
+
+  50% { transform: translateX(-1500px); }
+  70% { transform: translateX(-1500px); }
+
+  75% { transform: translateX(-2250px); }
+  95% { transform: translateX(-2250px); }
+
+  100% { transform: translateX(-3000px); }
+}
